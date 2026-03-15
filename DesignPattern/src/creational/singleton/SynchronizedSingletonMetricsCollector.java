@@ -1,3 +1,4 @@
+
 public class SynchronizedSingletonMetricsCollector {
     private static SynchronizedSingletonMetricsCollector instance;
 
